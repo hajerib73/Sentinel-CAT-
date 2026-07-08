@@ -1,0 +1,4 @@
+[INFO] Everything is fine.
+[WARNING] Unusual login attempt.
+[CRITICAL] Kernel panic detected.
+
