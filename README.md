@@ -65,13 +65,13 @@ Intelligent Classification System
 Analyze event sequences and repetition patterns to identify suspicious behavior more accurately.
 
 Project Structure
-كتابة تعليمات برمجية
+
 SentinelCAT/
     sentinel.c
     cat_ui.cpp
     Makefile
     test_log.txt
 How to Run
-كتابة تعليمات برمجية
+
 make
 ./sentinel_cat test_log.txt
